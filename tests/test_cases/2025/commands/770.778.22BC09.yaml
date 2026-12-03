@@ -1,0 +1,8 @@
+command_id: 770.778.22BC09
+test_cases:
+- expected_values:
+    BAYON_HL_HIGH: 0
+    BAYON_HL_LOW: 0
+  response: |-
+    778100B62BC09342003
+    77821CC20000000AAAA

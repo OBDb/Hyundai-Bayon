@@ -1,0 +1,32 @@
+command_id: 770.778.22BC09
+test_cases:
+- expected_values:
+    BAYON_HL_HIGH: 0
+    BAYON_HL_LOW: 0
+  response: |-
+    778100B62BC09302003
+    77821CC00000000AAAA
+- expected_values:
+    BAYON_HL_HIGH: 0
+    BAYON_HL_LOW: 0
+  response: |-
+    778100B62BC09302003
+    77821CC00040000AAAA
+- expected_values:
+    BAYON_HL_HIGH: 0
+    BAYON_HL_LOW: 0
+  response: |-
+    778100B62BC09302003
+    77821CC0004C000AAAA
+- expected_values:
+    BAYON_HL_HIGH: 0
+    BAYON_HL_LOW: 0
+  response: |-
+    778100B62BC09302003
+    77821CC08000000AAAA
+- expected_values:
+    BAYON_HL_HIGH: 0
+    BAYON_HL_LOW: 0
+  response: |-
+    778100B62BC09302003
+    77821CC0800C000AAAA
