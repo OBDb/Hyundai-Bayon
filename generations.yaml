@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Hyundai_Bayon"
+
+generations:
+  - name: "First Generation (BC3 CUV)"
+    start_year: 2021
+    end_year: null
+    description: "Subcompact crossover on the i20's platform, with the 1.0 L T-GDi three-cylinder (with or without 48 V mild hybrid) and 1.2 L MPi engines, manual, iMT or seven-speed DCT."

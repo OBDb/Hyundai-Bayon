@@ -1,0 +1,12 @@
+command_id: 770.778.22BC04
+test_cases:
+- expected_values:
+    BAYON_BELT_RL: 0
+    BAYON_BELT_RM: 0
+    BAYON_BELT_RR: 0
+    BAYON_GEAR_R: 0
+    BAYON_LOCK_FL: 1
+    BAYON_LOCK_FR: 1
+  response: |-
+    778100B62BC04F02373
+    77821200D000000AAAA

@@ -1,0 +1,16 @@
+command_id: 770.778.22BC03
+test_cases:
+- expected_values:
+    BAYON_BELT_DRIV: 0
+    BAYON_BELT_PASS: 0
+    BAYON_DEFOG_SW: 0
+    BAYON_DOOR_FL: 0
+    BAYON_DOOR_FR: 0
+    BAYON_DOOR_RL: 0
+    BAYON_DOOR_RR: 0
+    BAYON_HANDBRAKE: 1
+    BAYON_HOOD: 0
+    BAYON_TRUNK: 0
+  response: |-
+    778100B62BC03FFEE20
+    77821634A600000AAAA

@@ -1,0 +1,20 @@
+command_id: 770.778.22BC08
+test_cases:
+- expected_values:
+    BAYON_TURN_L: 0
+    BAYON_TURN_R: 0
+  response: |-
+    778100B62BC0800F780
+    77821BC0004011CAAAA
+- expected_values:
+    BAYON_TURN_L: 0
+    BAYON_TURN_R: 0
+  response: |-
+    778100B62BC0800F780
+    77821BC0007001CAAAA
+- expected_values:
+    BAYON_TURN_L: 0
+    BAYON_TURN_R: 0
+  response: |-
+    778100B62BC0800F780
+    77821BC0007011CAAAA
